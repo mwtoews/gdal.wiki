@@ -8,5 +8,5 @@ make install
 cd /tmp/foo
 export LD_LIBRARY_PATH=/tmp/foo/lib
 export PATH=/tmp/foo/bin:$PATH
-export PYTHONPATH=/tmp/foo/lib/python2.7/dist-packages
+export PYTHONPATH=/tmp/foo/lib/python3/dist-packages
 ```
