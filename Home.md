@@ -11,4 +11,5 @@ export PATH=/tmp/foo/bin:$PATH
 export PYTHONPATH=/tmp/foo/lib/python3/dist-packages
 cd autotest/
 python3 -m pytest -v pyscripts/test_gdal2tiles.py::test_gdal2tiles_py_resampling_option
+
 ```
